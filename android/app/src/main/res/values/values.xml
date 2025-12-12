@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="google_app_id">1:156435817294:android:886fe875e3d9d68dd5f41f</string>
+    <string name="google_api_key">AIzaSyDIiitAdyCxbmHZGodIbo_ILFkCP9LIuKE</string>
+    <string name="gcm_defaultSenderId">156435817294</string>
+    <string name="project_id">lab2-meals</string>
+    <string name="google_storage_bucket">lab2-meals.firebasestorage.app</string>
+</resources>

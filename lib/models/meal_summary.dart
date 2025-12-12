@@ -2,8 +2,14 @@ class MealSummary {
   final String id;
   final String name;
   final String thumb;
+  bool isFavorite;
 
-  MealSummary({required this.id, required this.name, required this.thumb});
+  MealSummary({
+    required this.id,
+    required this.name,
+    required this.thumb,
+    this.isFavorite = false,
+  });
 
   factory MealSummary.fromJson(Map<String, dynamic> json) {
     return MealSummary(
